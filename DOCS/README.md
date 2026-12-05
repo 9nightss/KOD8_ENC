@@ -60,7 +60,7 @@ the desktop app calls it.
 
 ## Not currently part of the app
 
-`kod8_unified.py` is a complete, separate Tkinter application with its own
+`kod8.py` is a complete, separate Tkinter application with its own
 ten-node pipeline (`node_1` … `node_10`) and its own "OEM Disk Provisioning
 (CL9)" tab. **Nothing in the running app imports it** — not `kod8_ui.py`,
 not `services/kod8_adapter.py`. It predates the current split between
@@ -86,5 +86,5 @@ python3 KOD8_ENC/kod8_ui.py
 ```
 
 `cryptography` is required by both live engines. `psutil` is only required
-if you also run `kod8_unified.py` directly (its drive-listing helper uses
+if you also run `kod8.py` directly (its drive-listing helper uses
 it; the running app does not).
