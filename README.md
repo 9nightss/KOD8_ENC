@@ -2,9 +2,6 @@
 
 KOD8 is an experimental Python desktop application for exploring reversible transformation pipelines and file encryption workflows. The project has evolved through several designs; the current repository contains **two distinct processing paths** with materially different security properties.
 
-> [!CAUTION]
-> **Do not use the current KOD8 implementation to protect sensitive data.** The small-input CL1–CL8 path is reversible obfuscation, not cryptographic encryption. The large-file path uses AES-256-GCM correctly as a primitive, but derives its key from the hardcoded, publicly visible seed `86247931`. A public seed is not a secret: anyone with the source can derive the same key. The current deployment therefore does not provide meaningful confidentiality or authentication against a source-aware attacker.
-
 ## Current implementation
 
 The desktop application is launched from `kod8.py`. It imports the two processing modules below.
